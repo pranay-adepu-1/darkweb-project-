@@ -1,0 +1,158 @@
+/* styles.css - simple, readable, teacher-friendly layout */
+
+/* Background image - change URL if you want a different image */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-image: url('');
+  background-size: cover;
+  background-attachment: fixed;
+  color: #222;
+}
+
+/* top nav */
+.topnav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(0,0,0,0.80);
+  color: #fff;
+  padding: 8px 12px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.topnav .brand {
+  font-weight: bold;
+  font-size: 1.05rem;
+  padding-right: 12px;
+  color: #fff;
+}
+
+.nav-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: calc(100% - 160px);
+  overflow-x: auto;
+  padding: 4px 0;
+}
+
+.nav-btn {
+  background: rgba(255,255,255,0.07);
+  color: #fff;
+  padding: 8px 10px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  border: 1px solid rgba(255,255,255,0.06);
+  white-space: nowrap;
+}
+
+.nav-btn:hover {
+  background: rgba(255,255,255,0.15);
+  transform: translateY(-1px);
+}
+
+/* main container */
+.container {
+  max-width: 1000px;
+  margin: 26px auto;
+  background: rgba(255,255,255,0.96);
+  padding: 22px;
+  border-radius: 10px;
+  box-shadow: 0 8px 28px rgba(0,0,0,0.28);
+}
+
+/* page sections */
+.page {
+  margin-bottom: 28px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.5rem;
+  color: #0a2f66;
+}
+
+p {
+  line-height: 1.6;
+  margin: 10px 0;
+  color: #222;
+}
+
+ul, ol {
+  margin-left: 18px;
+  color: #222;
+}
+
+/* buttons */
+.button-row, .big-btns {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin: 12px 0;
+}
+
+.big-btn {
+  display: inline-block;
+  padding: 12px 16px;
+  background: #0057b7;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  border: 2px solid rgba(0,0,0,0.08);
+}
+
+.small-btn {
+  display: inline-block;
+  padding: 8px 10px;
+  background: #0b8457;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.small-btn:hover, .big-btn:hover {
+  opacity: 0.95;
+}
+
+/* nav-back link style */
+.back-top {
+  margin-top: 12px;
+}
+
+/* video panel */
+.video-panel iframe {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+/* footer */
+.site-footer {
+  margin: 18px auto;
+  max-width: 1000px;
+  color: #fff;
+}
+
+.site-footer .footer-inner {
+  background: rgba(0,0,0,0.75);
+  padding: 14px 18px;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .nav-row { gap: 4px; }
+  .nav-btn { padding: 6px 8px; font-size: 0.85rem; }
+  .container { margin: 14px; padding: 16px; }
+  h1 { font-size: 1.3rem; }
+}
